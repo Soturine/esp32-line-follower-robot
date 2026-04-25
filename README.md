@@ -13,7 +13,7 @@ Este repositório organiza e documenta um projeto já desenvolvido anteriormente
 
 Projeto acadêmico concluído e atualmente documentado para publicação no GitHub.
 
-O código principal foi importado a partir de um arquivo `.txt` original e organizado como um projeto ESP-IDF em C. A lógica de controle foi mantida, com ajustes apenas de organização, comentários e legibilidade.
+O protótipo físico e o código principal já haviam sido desenvolvidos anteriormente. Nesta etapa, o material foi importado a partir de um arquivo `.txt` original e organizado como um projeto ESP-IDF em C. A lógica de controle foi mantida, com ajustes apenas de organização, comentários e legibilidade.
 
 ## Objetivo
 
@@ -195,7 +195,7 @@ As fotos e vídeos da montagem podem ser adicionados futuramente em:
 - `assets/images/wiring.jpg`
 - link de vídeo no README
 
-Enquanto esses arquivos não forem adicionados, a documentação permanece pronta para receber imagens reais do protótipo.
+Enquanto esses arquivos não forem adicionados, a documentação permanece pronta para receber imagens reais do protótipo. Imagens fictícias não foram incluídas para não representar uma montagem diferente da que foi usada no projeto acadêmico.
 
 ## Aprendizados
 
@@ -222,7 +222,7 @@ Este projeto consolidou práticas importantes de sistemas embarcados e robótica
 
 Este robô segue linha faz parte de uma mesma base conceitual de robótica acadêmica que também pode ser aplicada a um **robô sumô**: ESP32, motores DC, ponte H, sensores e uma plataforma física semelhante.
 
-Neste repositório, a lógica documentada é a variação **segue linha**. O robô sumô poderá ser publicado futuramente em outro repositório relacionado, ou ambos poderão ser organizados como projetos irmãos de uma plataforma robótica maior com múltiplos modos de operação.
+Neste repositório, a lógica documentada é exclusivamente a variação **segue linha**. O robô sumô não está implementado aqui; ele poderá ser publicado futuramente em outro repositório relacionado, ou ambos poderão ser organizados como projetos irmãos de uma plataforma robótica maior com múltiplos modos de operação.
 
 Link futuro:
 
