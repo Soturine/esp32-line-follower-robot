@@ -13,7 +13,7 @@ Este repositório organiza e documenta um projeto já desenvolvido anteriormente
 
 Projeto acadêmico concluído e atualmente documentado para publicação no GitHub.
 
-O protótipo físico e o código principal já haviam sido desenvolvidos anteriormente. Nesta etapa, o material foi importado a partir de um arquivo `.txt` original e organizado como um projeto ESP-IDF em C. A lógica de controle foi mantida, com ajustes apenas de organização, comentários e legibilidade.
+O protótipo físico e o código principal já haviam sido desenvolvidos anteriormente. O firmware foi organizado em uma estrutura PlatformIO + ESP-IDF, com documentação técnica para facilitar leitura, manutenção e reprodução do projeto. A lógica principal do robô foi preservada, com ajustes apenas de organização, comentários e legibilidade.
 
 ## Objetivo
 
@@ -220,13 +220,13 @@ Este projeto consolidou práticas importantes de sistemas embarcados e robótica
 
 ## Projetos Relacionados
 
-Este robô segue linha faz parte de uma mesma base conceitual de robótica acadêmica que também pode ser aplicada a um **robô sumô**: ESP32, motores DC, ponte H, sensores e uma plataforma física semelhante.
+Este robô segue linha e o [ESP32 Sumo Robot](https://github.com/Soturine/esp32-sumo-robot) são projetos acadêmicos relacionados. Ambos partem de uma base robótica semelhante, com ESP32, motores DC, ponte H e sensores, mudando principalmente o objetivo do robô e a lógica de controle.
 
-Neste repositório, a lógica documentada é exclusivamente a variação **segue linha**. O robô sumô não está implementado aqui; ele poderá ser publicado futuramente em outro repositório relacionado, ou ambos poderão ser organizados como projetos irmãos de uma plataforma robótica maior com múltiplos modos de operação.
+Este repositório documenta exclusivamente a versão **segue linha**. O repositório relacionado documenta a versão de **robô sumô autônomo**, mantendo os projetos como variações complementares de uma plataforma robótica acadêmica.
 
-Link futuro:
+Repositório relacionado:
 
-- Robô sumô ESP32: a definir
+- [ESP32 Sumo Robot](https://github.com/Soturine/esp32-sumo-robot)
 
 ## Sobre o Projeto
 
