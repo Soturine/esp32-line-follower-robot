@@ -20,3 +20,7 @@ Before material discovery, development, audit, correction or promotion inspect a
 ## Research leads (recheck at adoption)
 - https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-guides/unit-tests.html
 - https://standards.ieee.org/ieee/29119-4/7500/
+
+## Preservation-oriented verification (NOT_RUN)
+
+Trace sensor table, control logic and motor command contract from the original firmware/report before any change. Use synthetic recorded inputs to characterize existing left/right/center/lost-line behavior and safe stop under the documented policy; never infer an undocumented policy. Build/host checks are not physical proof. For any later authorized bench or track experiment, record firmware SHA, sensor calibration, surface, power and observed trajectory, with safe stop and no uncontrolled motion. Compare preserving the teaching implementation with minimal fix; no migration or hardware experiment in this PR. [NASA V&V](https://www.nasa.gov/reference/5-0-product-realization/).
